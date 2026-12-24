@@ -1,1 +1,2 @@
-# osi-tcpip-fund
+# osi-tcpip-fund  
+Learn about OSI and TCP/IP models.  
